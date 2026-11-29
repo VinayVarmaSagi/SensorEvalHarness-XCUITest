@@ -1,0 +1,31 @@
+{
+  "configurations" : [
+    {
+      "id" : "A357676C-B588-4AB1-BC0B-E76C83FED86D",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "performanceAntipatternCheckerEnabled" : true,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:SensorEvalHarness.xcodeproj",
+      "identifier" : "37B1C1D530BB959800F0B125",
+      "name" : "SensorEvalHarness"
+    },
+    "testInteropMode" : "complete",
+    "uiTestingScreenshotsLifetime" : "keepAlways"
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:SensorEvalHarness.xcodeproj",
+        "identifier" : "37B1C1EC30BB959900F0B125",
+        "name" : "SensorEvalHarnessUITests"
+      }
+    }
+  ],
+  "version" : 1
+}
